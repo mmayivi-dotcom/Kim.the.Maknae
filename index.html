@@ -1,0 +1,1960 @@
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>KIM the maknae — Tu le découvres avant tout le monde</title>
+<meta name="description" content="KIM the maknae, 10 ans. Chant, danse, théâtre. Le maknae qui monte. Découvrez sa pépite avant tout le monde — demandez ses démos." />
+<meta property="og:title" content="KIM the maknae — Tu le découvres avant tout le monde" />
+<meta property="og:description" content="10 ans. Chant, danse, théâtre. Le maknae qui monte. Demande ses démos." />
+<meta property="og:type" content="website" />
+<meta property="og:image" content="logo-kim.png" />
+<meta name="theme-color" content="#8B6FC7" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><text y='26' font-size='26'>✦</text></svg>" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" />
+<style>
+/* ============================================================
+   KIM the maknae — site vitrine one-page
+   Design Arena livrable autonome
+   ============================================================ */
+
+:root{
+  --lilac:#B9A3E3;
+  --violet:#8B6FC7;
+  --cream:#FBF7EF;
+  --cream-2:#F6EEF5;
+  --coral:#F28C8C;
+  --gold:#F5D77E;
+  --prune:#3A3340;
+  --prune-soft:#5A4F66;
+  --neon-violet:#9D6CFF;
+  --neon-rose:#FF5A8A;
+  --shadow:0 8px 30px rgba(139,111,199,.18);
+  --shadow-soft:0 4px 14px rgba(139,111,199,.10);
+  --radius:18px;
+  --radius-lg:26px;
+  --maxw:1180px;
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Poppins',system-ui,sans-serif;
+  color:var(--prune);
+  background:var(--cream);
+  line-height:1.6;
+  overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+}
+
+/* ---------------- Typography ---------------- */
+h1,h2,h3,h4{
+  font-family:'Fredoka',system-ui,sans-serif;
+  font-weight:600;
+  line-height:1.15;
+  color:var(--prune);
+}
+h1{font-size:clamp(2.6rem,7vw,4.4rem);letter-spacing:.01em}
+h2{font-size:clamp(1.9rem,4vw,2.7rem);letter-spacing:.01em}
+h3{font-size:clamp(1.3rem,2.4vw,1.7rem)}
+p{font-size:1rem;line-height:1.7;color:var(--prune-soft)}
+a{color:var(--violet);text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+
+/* ---------------- Reusable ---------------- */
+.container{max-width:var(--maxw);margin:0 auto;padding:0 22px}
+.section{padding:clamp(4rem,8vh,7rem) 0}
+.section-label{
+  display:inline-flex;align-items:center;gap:8px;
+  font-family:'Fredoka',sans-serif;font-weight:600;
+  font-size:.85rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--violet);margin-bottom:14px;
+}
+.section-label::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--coral);box-shadow:0 0 8px var(--coral)}
+.eyebrow-text{font-size:.82rem;letter-spacing:.22em;text-transform:uppercase;color:var(--violet);font-weight:600}
+
+/* ---------------- Buttons ---------------- */
+.btn{
+  display:inline-flex;align-items:center;gap:10px;
+  font-family:'Fredoka',sans-serif;font-weight:600;
+  padding:.9rem 1.7rem;border-radius:60px;
+  background:var(--violet);color:#fff;
+  box-shadow:0 6px 22px rgba(139,111,199,.32);
+  transition:transform .18s ease,box-shadow .18s ease,background .2s;
+  border:2px solid transparent;
+  position:relative;overflow:hidden;
+}
+.btn:hover{transform:translateY(-2px) scale(1.02);box-shadow:0 10px 30px rgba(139,111,199,.42)}
+.btn:active{transform:scale(.97)}
+.btn:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.btn.coral{background:var(--coral);box-shadow:0 6px 22px rgba(242,140,140,.34)}
+.btn.coral:hover{box-shadow:0 10px 30px rgba(242,140,140,.44)}
+.btn.gold{background:var(--gold);color:var(--prune);box-shadow:0 6px 22px rgba(245,215,126,.34)}
+.btn.gold:hover{box-shadow:0 10px 30px rgba(245,215,126,.44);background:#f9e07a}
+.btn.ghost{background:transparent;color:var(--violet);border:2px solid var(--violet)}
+.btn.ghost:hover{background:var(--violet);color:#fff}
+.btn .arrow{font-size:1.2rem;transition:transform .2s}
+.btn:hover .arrow{transform:translateX(4px)}
+
+/* ---------------- Decor ---------------- */
+.glow-violet{
+  box-shadow:0 0 0 0 rgba(157,108,255,0) inset,
+             0 0 30px rgba(157,108,255,.15);
+}
+.lucky-star{
+  position:fixed;pointer-events:none;z-index:9999;
+  width:14px;height:14px;border-radius:50%;
+  background:var(--gold);
+  box-shadow:0 0 14px var(--gold),0 0 28px rgba(245,215,126,.5);
+  mix-blend-mode:screen;filter:saturate(1.2);
+}
+
+/* ============================================================
+   CUSTOM CURSOR (desktop, reduced-motion off)
+   ============================================================ */
+#cursor-star{
+  position:fixed;
+  width:34px;height:34px;border-radius:50%;
+  pointer-events:none;z-index:10000;
+  transform:translate(-50%,-50%);
+  background:radial-gradient(circle at 35% 35%,#fff,transparent 55%),
+             radial-gradient(circle at 70% 70%,var(--gold),transparent 60%),
+             var(--gold);
+  box-shadow:0 0 18px var(--gold),0 0 36px rgba(245,215,126,.4);
+  mix-blend-mode:screen;
+  display:none;
+}
+#cursor-star::after{
+  content:"";position:absolute;inset:50%;
+  border-radius:50%;
+  background:radial-gradient(circle,var(--gold),transparent 70%);
+  animation:twinkle 1.6s ease-in-out infinite alternate;
+}
+@keyframes twinkle{from{opacity:.4;transform:scale(.85)}to{opacity:1;transform:scale(1.15)}}
+
+@media (hover:hover) and (pointer:fine){
+  #cursor-star{display:block}
+}
+
+/* ============================================================
+   NAV
+   ============================================================ */
+.nav{
+  position:fixed;top:0;left:0;right:0;z-index:100;
+  padding:12px 22px;
+  background:linear-gradient(180deg,rgba(251,247,239,.86),rgba(251,247,239,.55));
+  backdrop-filter:blur(14px) saturate(140%);
+  -webkit-backdrop-filter:blur(14px) saturate(140%);
+  border-bottom:1px solid rgba(185,163,227,.25);
+  display:flex;align-items:center;justify-content:space-between;
+  transition:transform .35s ease;
+}
+.nav.close{transform:translateY(-100%)}
+.nav-logo{
+  display:flex;align-items:center;gap:10px;
+  font-family:'Fredoka',sans-serif;font-weight:700;
+  color:var(--prune);font-size:1.05rem;
+}
+.nav-logo span.kr{display:inline-block;font-size:1.2rem;color:var(--violet);margin-left:2px;opacity:.8}
+.nav-links{display:flex;gap:18px;align-items:center}
+.nav-links a{
+  font-size:.85rem;font-weight:500;color:var(--prune-soft);
+  padding:.4rem .2rem;border-radius:8px;
+  transition:color .2s,background .2s;
+}
+.nav-links a:hover{color:var(--violet);background:rgba(185,163,227,.14)}
+.nav-cta{
+  font-family:'Fredoka',sans-serif;font-weight:600;
+  font-size:.82rem;padding:.5rem 1rem;border-radius:60px;
+  background:var(--violet);color:#fff;border:none;
+  box-shadow:0 4px 14px rgba(139,111,199,.28);
+  transition:transform .15s,box-shadow .15s;
+}
+.nav-cta:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(139,111,199,.36)}
+.nav-cta:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+
+/* ============================================================
+   HERO
+   ============================================================ */
+.hero{
+  min-height:100vh;
+  display:flex;flex-direction:column;
+  align-items:center;justify-content:center;
+  text-align:center;
+  position:relative;
+  padding:120px 22px 80px;
+  overflow:hidden;
+}
+.hero-bg{
+  position:absolute;inset:0;pointer-events:none;
+  background:
+    radial-gradient(ellipse 80% 60% at 50% 0%,rgba(185,163,227,.28),transparent 70%),
+    radial-gradient(ellipse 50% 40% at 50% 100%,rgba(242,140,140,.12),transparent 70%);
+}
+.stars-layer{
+  position:absolute;inset:0;overflow:hidden;
+  pointer-events:none;
+}
+.star{
+  position:absolute;width:4px;height:4px;border-radius:50%;
+  background:var(--gold);
+  box-shadow:0 0 6px var(--gold),0 0 14px rgba(245,215,126,.6);
+  animation:twinkle 3s ease-in-out infinite alternate;
+}
+@keyframes twinkle{
+  0%{opacity:.25;transform:scale(.7)}
+  100%{opacity:1;transform:scale(1.2)}
+}
+
+/* halo autour du logo */
+.halo-ring{
+  position:absolute;width:320px;height:320px;border-radius:50%;
+  background:radial-gradient(circle,rgba(157,108,255,.22),transparent 70%);
+  filter:blur(18px);
+  animation:haloPulse 4s ease-in-out infinite alternate;
+}
+@keyframes haloPulse{
+  0%{transform:scale(1);opacity:.7}
+  100%{transform:scale(1.18);opacity:1}
+}
+.halo-ring.drift{
+  animation:haloDrift 7s ease-in-out infinite alternate;
+}
+@keyframes haloDrift{
+  0%{transform:translate(-4px,-6px) scale(1)}
+  100%{transform:translate(6px,4px) scale(1.15)}
+}
+
+/* Logo placeholder — vraie image à coller */
+.logo-wrap{
+  position:relative;z-index:2;
+  margin-bottom:30px;
+  animation:logoFloat 5s ease-in-out infinite alternate;
+}
+@keyframes logoFloat{
+  0%{transform:translateY(0)}
+  100%{transform:translateY(-8px)}
+}
+.logo-img{
+  width:min(220px,50vw);height:auto;
+  display:block;
+  border-radius:22px;
+  background:linear-gradient(135deg,var(--cream-2),var(--cream));
+  box-shadow:0 14px 40px rgba(139,111,199,.18);
+  border:2px solid rgba(185,163,227,.4);
+  transition:transform .3s;
+}
+.logo-img:hover{transform:scale(1.03) rotate(-1deg)}
+.logo-img.alt{
+  /* illustration chibi SVG de secours si logo absent */
+  width:180px;height:180px;
+  border-radius:50%/40%;
+  background:linear-gradient(180deg,#5b3f2a,#3a2618);
+  border:3px solid var(--lilac);
+  display:flex;align-items:center;justify-content:center;
+  color:var(--lilac);font-family:'Fredoka',sans-serif;font-weight:700;
+  font-size:1.4rem;letter-spacing:.04em;
+  box-shadow:0 0 30px rgba(157,108,255,.3),inset 0 0 30px rgba(0,0,0,.3);
+  position:relative;
+  overflow:hidden;
+}
+.logo-img.alt::before{
+  /* afro crépus stylisé autour de la tête */
+  content:"";position:absolute;inset:-6px;border-radius:50%;
+  background:
+    radial-gradient(ellipse 140% 120% at 50% 30%,#1a1108 0%,transparent 60%),
+    radial-gradient(ellipse 120% 100% at 50% 25%,#2b1810 0%,transparent 55%),
+    radial-gradient(ellipse 100% 90% at 50% 20%,#0d0704 0%,transparent 50%);
+  opacity:.85;
+  filter:blur(2px);
+}
+.logo-img.alt::after{
+  content:"";position:absolute;width:70%;height:60%;
+  top:18%;left:15%;
+  background:linear-gradient(180deg,#e8c9a0,#d4a878);
+  border-radius:45% 45% 42% 42%;
+  box-shadow:inset 0 -6px 10px rgba(0,0,0,.2);
+}
+.hero-title{
+  position:relative;z-index:2;
+  margin-bottom:14px;
+}
+.hero-sub{
+  position:relative;z-index:2;
+  max-width:560px;margin:0 auto 30px;
+  font-size:clamp(1rem,2vw,1.2rem);
+  color:var(--prune-soft);
+}
+.hero-cta-row{
+  position:relative;z-index:2;
+  display:flex;flex-wrap:wrap;gap:14px;justify-content:center;
+}
+.scroll-hint{
+  position:absolute;bottom:24px;left:50%;
+  transform:translateX(-50%);
+  display:flex;flex-direction:column;align-items:center;gap:6px;
+  color:var(--violet);opacity:.7;
+  font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;
+  animation:scrollBounce 2.4s ease-in-out infinite;
+}
+.scroll-hint .arrow{
+  width:22px;height:22px;border-radius:50%;
+  border:2px solid var(--violet);
+  display:flex;align-items:center;justify-content:center;
+  font-size:.7rem;animation:arrowBounce 2.4s ease-in-out infinite;
+}
+@keyframes arrowBounce{0%,100%{transform:translateY(0)}50%{transform:translateY(6px)}}
+@keyframes scrollBounce{0%,100%{opacity:.6}50%{opacity:.95}}
+
+/* ============================================================
+   TRAINEE LEVEL BAR (scroll-driven)
+   ============================================================ */
+.trainee-bar-wrap{
+  position:fixed;left:14px;bottom:18px;z-index:90;
+  width:120px;
+  background:rgba(251,247,239,.7);
+  backdrop-filter:blur(8px);
+  border:1px solid rgba(185,163,227,.25);
+  border-radius:60px;padding:8px 10px;
+  display:flex;flex-direction:column;gap:6px;
+  opacity:0;transform:translateY(10px);
+  transition:opacity .6s,transform .6s;
+}
+.trainee-bar-wrap.visible{opacity:1;transform:translateY(0)}
+.trainee-bar-label{
+  font-family:'Fredoka',sans-serif;font-size:.62rem;
+  letter-spacing:.16em;text-transform:uppercase;color:var(--violet);
+  text-align:center;
+}
+.trainee-bar-track{
+  width:100%;height:6px;border-radius:6px;
+  background:rgba(185,163,227,.2);
+  overflow:hidden;position:relative;
+}
+.trainee-bar-fill{
+  height:100%;width:0;border-radius:6px;
+  background:linear-gradient(90deg,var(--lilac),var(--gold),var(--coral));
+  transition:width 1s cubic-bezier(.2,.7,.2,1);
+  box-shadow:0 0 8px rgba(245,215,126,.5);
+}
+.trainee-bar-cap{
+  font-size:.55rem;color:var(--prune-soft);text-align:center;
+  letter-spacing:.04em;
+}
+
+/* ============================================================
+   SECTION: TRAINEE CARD (flip photocard)
+   ============================================================ */
+.trainee-card{
+  perspective:1400px;
+  max-width:460px;margin:0 auto;
+}
+.flip-card{
+  position:relative;width:100%;height:clamp(320px,60vh,420px);
+  transform-style:preserve-3d;
+  transition:transform .6s cubic-bezier(.2,.7,.2,1);
+  cursor:pointer;
+}
+.flip-card.flipped{transform:rotateY(180deg)}
+.flip-face{
+  position:absolute;inset:0;
+  backface-visibility:hidden;-webkit-backface-visibility:hidden;
+  border-radius:24px;
+  background:linear-gradient(135deg,var(--cream-2),var(--cream));
+  box-shadow:var(--shadow);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  padding:28px;text-align:center;
+  overflow:hidden;
+}
+.flip-face::before{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(ellipse at 50% 0%,rgba(185,163,227,.18),transparent 60%);
+  pointer-events:none;
+}
+.flip-recto{
+  z-index:2;
+  border:2px solid rgba(185,163,227,.35);
+}
+.flip-recto .pc-badge{
+  position:absolute;top:16px;left:16px;
+  font-family:'Fredoka',sans-serif;font-size:.62rem;
+  letter-spacing:.2em;text-transform:uppercase;color:var(--violet);
+  background:rgba(251,247,239,.7);padding:.3rem .8rem;border-radius:30px;
+  border:1px solid rgba(185,163,227,.3);
+}
+.flip-recto .pc-edition{
+  position:absolute;bottom:14px;right:14px;
+  font-size:.62rem;color:var(--prune-soft);letter-spacing:.1em;
+  background:rgba(251,247,239,.6);padding:.2rem .6rem;border-radius:20px;
+}
+.flip-recto .pc-figure{
+  width:clamp(120px,30vw,180px);height:clamp(120px,30vw,180px);
+  border-radius:50%/40%;
+  background:linear-gradient(180deg,#5b3f2a,#3a2618);
+  border:3px solid var(--lilac);
+  display:flex;align-items:center;justify-content:center;
+  color:var(--lilac);
+  font-family:'Fredoka',sans-serif;font-weight:700;
+  font-size:1.8rem;letter-spacing:.04em;
+  position:relative;overflow:hidden;
+  box-shadow:0 0 30px rgba(157,108,255,.25),inset 0 0 40px rgba(0,0,0,.25);
+  margin-bottom:18px;
+}
+.flip-recto .pc-figure::before{
+  content:"";position:absolute;inset:-8px;border-radius:50%;
+  background:
+    radial-gradient(ellipse 140% 120% at 50% 30%,#1a1108 0%,transparent 60%),
+    radial-gradient(ellipse 120% 100% at 50% 25%,#2b1810 0%,transparent 55%);
+  opacity:.8;filter:blur(3px);
+}
+.flip-recto .pc-figure::after{
+  content:"";position:absolute;width:72%;height:62%;
+  top:18%;left:14%;
+  background:linear-gradient(180deg,#e8c9a0,#d4a878);
+  border-radius:45% 45% 42% 42%;
+  box-shadow:inset 0 -6px 10px rgba(0,0,0,.2);
+}
+.flip-recto .pc-name{
+  font-family:'Fredoka',sans-serif;font-weight:700;
+  font-size:clamp(1.4rem,3vw,2rem);color:var(--prune);
+  position:relative;z-index:1;
+  text-shadow:0 2px 0 rgba(251,247,239,.6);
+}
+.flip-recto .pc-title{
+  font-size:.78rem;color:var(--violet);letter-spacing:.18em;
+  text-transform:uppercase;margin-top:4px;font-weight:600;
+}
+.flip-recto .tap-hint{
+  margin-top:14px;font-size:.7rem;color:var(--prune-soft);
+  opacity:.7;letter-spacing:.06em;
+}
+.flip-recto .tap-hint .key{
+  display:inline-block;padding:.1rem .5rem;border-radius:6px;
+  background:rgba(185,163,227,.2);border:1px solid rgba(185,163,227,.4);
+  font-family:'Fredoka',sans-serif;font-weight:600;font-size:.62rem;
+}
+
+.flip-verso{
+  transform:rotateY(180deg);
+  z-index:1;
+  background:linear-gradient(135deg,#2a1f3d,#1f1530);
+  color:#fff;
+  border:2px solid rgba(157,108,255,.4);
+  box-shadow:0 0 40px rgba(157,108,255,.25),var(--shadow);
+}
+.flip-verso::before{
+  content:"";position:absolute;inset:0;
+  background:
+    repeating-linear-gradient(45deg,rgba(157,108,255,.06) 0 8px,transparent 8px 16px),
+    radial-gradient(ellipse at 50% 0%,rgba(245,215,126,.18),transparent 50%);
+  pointer-events:none;
+}
+.flip-verso .pc-avatar{
+  width:74px;height:74px;border-radius:50%/40%;
+  background:linear-gradient(180deg,#5b3f2a,#3a2618);
+  border:2px solid var(--lilac);
+  box-shadow:0 0 16px rgba(157,108,255,.3);
+  position:relative;overflow:hidden;
+}
+.flip-verso .pc-avatar::before{
+  content:"";position:absolute;inset:-6px;border-radius:50%;
+  background:radial-gradient(ellipse 140% 120% at 50% 30%,#1a1108 0%,transparent 60%);
+  opacity:.7;filter:blur(2px);
+}
+.flip-verso .pc-avatar::after{
+  content:"";position:absolute;width:70%;height:60%;
+  top:18%;left:15%;
+  background:linear-gradient(180deg,#e8c9a0,#d4a878);
+  border-radius:45% 45% 42% 42%;
+}
+.flip-verso .pc-vername{
+  font-family:'Fredoka',sans-serif;font-weight:700;
+  font-size:1.5rem;margin-top:14px;letter-spacing:.02em;
+}
+.flip-verso .pc-vertitle{
+  font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--gold);font-weight:600;margin-bottom:14px;
+}
+.pc-badges{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:14px}
+.pc-badge-tag{
+  font-size:.72rem;font-weight:500;padding:.3rem .8rem;border-radius:30px;
+  background:rgba(245,215,126,.16);color:var(--gold);
+  border:1px solid rgba(245,215,126,.25);
+  letter-spacing:.04em;
+}
+.flip-verso .pc-fact{font-size:.78rem;color:rgba(255,255,255,.82);line-height:1.7;margin-bottom:6px}
+.flip-verso .pc-fact strong{color:var(--gold);font-weight:600}
+.flip-verso .pc-status{
+  margin-top:14px;padding:.5rem 1rem;border-radius:30px;
+  background:linear-gradient(90deg,rgba(242,140,140,.2),rgba(157,108,255,.2));
+  border:1px solid rgba(242,140,140,.3);
+  font-family:'Fredoka',sans-serif;font-weight:600;font-size:.85rem;
+  color:var(--coral);
+}
+.flip-verso .pc-status .big{font-size:1rem}
+
+/* ============================================================
+   SECTION: PARCOURS (scroll timeline)
+   ============================================================ */
+.timeline{position:relative;padding:20px 0}
+.timeline-line{
+  position:absolute;left:0;right:0;top:40px;bottom:40px;
+  width:2px;background:linear-gradient(180deg,var(--lilac),var(--gold),var(--coral));
+  opacity:.35;
+}
+.timeline-item{
+  position:relative;
+  padding:0 0 40px 70px;
+  opacity:0;transform:translateY(30px);
+  transition:opacity .6s ease,transform .6s ease;
+}
+.timeline-item.revealed{opacity:1;transform:translateY(0)}
+.timeline-item .dot{
+  position:absolute;left:-2px;top:6px;
+  width:16px;height:16px;border-radius:50%;
+  background:var(--cream);
+  border:3px solid var(--violet);
+  box-shadow:0 0 0 4px rgba(139,111,199,.12),0 0 12px rgba(157,108,255,.3);
+  z-index:2;
+}
+.timeline-card{
+  background:var(--cream);
+  border:1px solid rgba(185,163,227,.25);
+  border-radius:var(--radius);
+  padding:22px 24px;
+  box-shadow:var(--shadow-soft);
+  transition:box-shadow .25s,border-color .25s,transform .25s;
+}
+.timeline-card:hover{
+  box-shadow:var(--shadow);
+  border-color:rgba(157,108,255,.4);
+  transform:translateX(4px);
+}
+.timeline-card .year{
+  font-family:'Fredoka',sans-serif;font-weight:700;
+  color:var(--coral);font-size:1rem;letter-spacing:.04em;
+}
+.timeline-card h3{font-size:1.25rem;margin:6px 0 8px}
+.timeline-card p{margin-bottom:8px}
+.timeline-card .extra{
+  font-size:.82rem;color:var(--prune-soft);
+  border-left:3px solid var(--lilac);
+  padding-left:12px;margin-top:8px;
+  opacity:0;max-height:0;overflow:hidden;
+  transition:opacity .4s,max-height .4s;
+}
+.timeline-card:hover .extra{opacity:1;max-height:120px}
+
+/* ============================================================
+   SECTION: CE QU'IL SAIT FAIRE (skills cards)
+   ============================================================ */
+.skills-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px;margin-top:24px;
+}
+.skill-card{
+  background:var(--cream);
+  border:1px solid rgba(185,163,227,.22);
+  border-radius:var(--radius);
+  padding:26px 22px;
+  box-shadow:var(--shadow-soft);
+  text-align:center;
+  position:relative;overflow:hidden;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.skill-card:hover{
+  transform:translateY(-6px);
+  box-shadow:var(--shadow);
+  border-color:rgba(157,108,255,.4);
+}
+.skill-card .icon{
+  width:64px;height:64px;border-radius:50%;
+  background:linear-gradient(135deg,var(--lilac),var(--violet));
+  display:flex;align-items:center;justify-content:center;
+  font-size:1.8rem;color:#fff;
+  margin:0 auto 14px;
+  box-shadow:0 6px 16px rgba(139,111,199,.28);
+  transition:transform .25s,box-shadow .25s;
+}
+.skill-card:hover .icon{
+  transform:scale(1.08) rotate(-4deg);
+  box-shadow:0 8px 22px rgba(139,111,199,.36);
+}
+.skill-card h3{font-size:1.2rem;margin-bottom:6px}
+.skill-card p{font-size:.88rem;margin:0}
+.skill-card .spark{
+  position:absolute;right:-6px;bottom:-6px;
+  font-size:1.4rem;opacity:0;
+  transition:opacity .3s,transform .3s;
+  transform:scale(.6);
+}
+.skill-card:hover .spark{opacity:.8;transform:scale(1)}
+
+/* ============================================================
+   SECTION: QUIZ
+   ============================================================ */
+.quiz{
+  background:linear-gradient(180deg,var(--cream),var(--cream-2));
+  border-radius:var(--radius-lg);
+  padding: clamp(2rem,4vh,3rem);
+  box-shadow:var(--shadow);
+  border:1px solid rgba(185,163,227,.2);
+  position:relative;overflow:hidden;
+}
+.quiz::before{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(ellipse at 80% 0%,rgba(242,140,140,.10),transparent 50%),
+             radial-gradient(ellipse at 0% 100%,rgba(185,163,227,.10),transparent 50%);
+  pointer-events:none;
+}
+.quiz-inner{position:relative;z-index:1}
+.quiz-progress{
+  height:8px;border-radius:8px;background:rgba(185,163,227,.18);
+  overflow:hidden;margin-bottom:24px;
+}
+.quiz-progress-fill{
+  height:100%;width:0;border-radius:8px;
+  background:linear-gradient(90deg,var(--lilac),var(--gold));
+  transition:width .45s cubic-bezier(.2,.7,.2,1);
+  box-shadow:0 0 10px rgba(245,215,126,.4);
+}
+.quiz-step{
+  display:none;
+  animation:quizIn .45s ease;
+}
+.quiz-step.active{display:block}
+@keyframes quizIn{
+  from{opacity:0;transform:translateY(14px)}
+  to{opacity:1;transform:translateY(0)}
+}
+.quiz-q{font-family:'Fredoka',sans-serif;font-weight:600;font-size:clamp(1.3rem,3vw,1.7rem);margin-bottom:8px}
+.quiz-context{
+  color:var(--prune-soft);font-size:.92rem;margin-bottom:22px;
+  padding:10px 14px;background:rgba(185,163,227,.10);
+  border-radius:12px;border:1px solid rgba(185,163,227,.18);
+}
+.quiz-options{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
+.q-opt{
+  display:flex;flex-direction:column;align-items:center;gap:6px;
+  padding:14px 12px;border-radius:16px;
+  background:var(--cream);border:2px solid rgba(185,163,227,.25);
+  cursor:pointer;transition:transform .15s,box-shadow .15s,background .2s,border-color .2s;
+  text-align:center;
+}
+.q-opt:hover{transform:translateY(-2px);box-shadow:var(--shadow-soft);border-color:var(--violet)}
+.q-opt:active{transform:scale(.97)}
+.q-opt:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.q-opt.selected{
+  background:var(--violet);color:#fff;border-color:var(--violet);
+  box-shadow:0 0 20px rgba(139,111,199,.3);
+}
+.q-opt .opt-icon{font-size:1.6rem}
+.q-opt .opt-label{font-family:'Fredoka',sans-serif;font-weight:600;font-size:.95rem}
+.q-opt .opt-sub{font-size:.72rem;opacity:.75}
+.quiz-nav{
+  display:flex;justify-content:space-between;align-items:center;
+  margin-top:24px;gap:12px;flex-wrap:wrap;
+}
+.quiz-back{
+  font-size:.85rem;color:var(--prune-soft);
+  padding:.5rem .8rem;border-radius:30px;
+  border:1px solid rgba(185,163,227,.25);
+  transition:background .2s,color .2s;
+}
+.quiz-back:hover{background:rgba(185,163,227,.14);color:var(--violet)}
+.quiz-next{
+  font-family:'Fredoka',sans-serif;font-weight:600;
+  padding:.7rem 1.6rem;border-radius:60px;
+  background:var(--violet);color:#fff;
+  box-shadow:0 6px 20px rgba(139,111,199,.3);
+  transition:transform .15s,box-shadow .15s;
+}
+.quiz-next:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(139,111,199,.4)}
+.quiz-next:disabled{opacity:.45;cursor:not-allowed;transform:none;box-shadow:none}
+.quiz-next:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+
+.quiz-result{
+  display:none;text-align:center;
+  animation:quizIn .5s ease;
+}
+.quiz-result.active{display:block}
+.quiz-result .result-badge{
+  display:inline-block;padding:.4rem 1rem;border-radius:30px;
+  background:linear-gradient(90deg,rgba(242,140,140,.2),rgba(157,108,255,.2));
+  border:1px solid rgba(242,140,140,.3);
+  color:var(--coral);font-family:'Fredoka',sans-serif;font-weight:600;
+  font-size:.85rem;letter-spacing:.1em;text-transform:uppercase;
+  margin-bottom:16px;
+}
+.quiz-result h3{font-size:clamp(1.5rem,3.5vw,2rem);margin-bottom:12px}
+.quiz-result .result-summary{
+  max-width:520px;margin:0 auto 24px;
+  color:var(--prune-soft);font-size:1rem;
+}
+.quiz-result .result-summary strong{color:var(--prune);font-weight:600}
+.quiz-result .result-cta{
+  display:inline-flex;align-items:center;gap:10px;
+  padding:.9rem 2rem;border-radius:60px;
+  background:var(--coral);color:#fff;
+  box-shadow:0 8px 28px rgba(242,140,140,.4);
+  font-family:'Fredoka',sans-serif;font-weight:700;
+  transition:transform .18s,box-shadow .18s;
+}
+.quiz-result .result-cta:hover{transform:translateY(-3px) scale(1.03);box-shadow:0 12px 34px rgba(242,140,140,.5)}
+.quiz-result .result-refresh{
+  margin-top:18px;font-size:.82rem;color:var(--prune-soft);
+}
+.quiz-result .result-refresh a{color:var(--violet);font-weight:600}
+.confetti-canvas{
+  position:absolute;inset:0;pointer-events:none;z-index:10;
+}
+
+/* ============================================================
+   SECTION: L'APERÇU SE MÉRITE (locked demos)
+   ============================================================ */
+.demos-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+  gap:20px;margin-top:24px;
+}
+.demo-card{
+  aspect-ratio:4/3;
+  border-radius:var(--radius);
+  background:linear-gradient(135deg,rgba(185,163,227,.18),rgba(157,108,255,.10));
+  border:1px solid rgba(185,163,227,.25);
+  box-shadow:var(--shadow-soft);
+  position:relative;overflow:hidden;
+  display:flex;flex-direction:column;
+  align-items:center;justify-content:center;
+  text-align:center;padding:24px;
+  transition:transform .3s,box-shadow .3s,border-color .3s;
+}
+.demo-card:hover{
+  transform:translateY(-6px);
+  box-shadow:var(--shadow);
+  border-color:rgba(157,108,255,.4);
+}
+.demo-card.locked{
+  filter:blur(2.5px) saturate(.5);
+  transition:transform .3s,box-shadow .3s,border-color .3s,filter .3s;
+}
+.demo-card.locked:hover{filter:blur(1.5px) saturate(.75)}
+.demo-card .lock{
+  font-size:2.2rem;color:var(--violet);
+  opacity:.6;text-shadow:0 0 14px rgba(157,108,255,.3);
+  margin-bottom:10px;
+  transition:opacity .3s,transform .3s;
+}
+.demo-card:hover .lock{opacity:1;transform:scale(1.1)}
+.demo-card .dm-icon{font-size:2.4rem;margin-bottom:8px}
+.demo-card .dm-title{
+  font-family:'Fredoka',sans-serif;font-weight:600;
+  font-size:1.05rem;color:var(--prune);
+  margin-bottom:6px;
+}
+.demo-card .dm-tag{
+  font-size:.72rem;color:var(--prune-soft);letter-spacing:.04em;
+  background:rgba(185,163,227,.14);padding:.2rem .7rem;border-radius:20px;
+}
+.demo-card .dm-hint{
+  margin-top:12px;font-size:.78rem;color:var(--violet);
+  font-weight:600;letter-spacing:.02em;
+  opacity:0;max-height:0;overflow:hidden;
+  transition:opacity .35s,max-height .35s;
+}
+.demo-card:hover .dm-hint{opacity:1;max-height:120px}
+.demo-card .glow-spot{
+  position:absolute;width:120px;height:120px;border-radius:50%;
+  background:radial-gradient(circle,rgba(157,108,255,.25),transparent 70%);
+  filter:blur(20px);top:-30px;right:-20px;
+  opacity:.6;transition:opacity .3s;
+}
+.demo-card:hover .glow-spot{opacity:1}
+
+.demo-cta-row{
+  margin-top:28px;text-align:center;
+}
+
+/* ============================================================
+   SECTION: CONTACT FINAL
+   ============================================================ */
+.contact-block{
+  background:linear-gradient(135deg,#2a1f3d,#1f1530);
+  color:#fff;
+  border-radius:var(--radius-lg);
+  padding:clamp(2.5rem,5vh,4rem);
+  box-shadow:var(--shadow);
+  position:relative;overflow:hidden;
+  text-align:center;
+}
+.contact-block::before{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(ellipse at 20% 0%,rgba(245,215,126,.12),transparent 45%),
+    radial-gradient(ellipse at 80% 100%,rgba(157,108,255,.15),transparent 45%);
+  pointer-events:none;
+}
+.contact-block h2{color:#fff;margin-bottom:10px}
+.contact-block .sub{color:rgba(255,255,255,.78);max-width:480px;margin:0 auto 24px}
+.contact-email{
+  display:inline-flex;align-items:center;gap:10px;
+  font-family:'Fredoka',sans-serif;font-weight:700;
+  font-size:1.15rem;color:#fff;
+  padding:.7rem 1.4rem;border-radius:60px;
+  background:var(--coral);
+  box-shadow:0 8px 28px rgba(242,140,140,.35);
+  transition:transform .18s,box-shadow .18s;
+  border:2px solid transparent;
+}
+.contact-email:hover{transform:translateY(-2px) scale(1.02);box-shadow:0 12px 34px rgba(242,140,140,.45)}
+.contact-email .at{color:var(--gold)}
+.contact-email:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.contact-foot{
+  margin-top:22px;font-size:.82rem;color:rgba(255,255,255,.6);
+  letter-spacing:.02em;
+}
+.contact-foot .available{color:var(--gold);font-weight:600}
+
+/* ============================================================
+   FOOTER
+   ============================================================ */
+.site-footer{
+  padding:30px 22px;
+  text-align:center;
+  border-top:1px solid rgba(185,163,227,.2);
+  background:var(--cream);
+  color:var(--prune-soft);
+  font-size:.85rem;
+}
+.site-footer .fighting{
+  font-family:'Fredoka',sans-serif;font-weight:700;color:var(--violet);
+  letter-spacing:.04em;
+}
+.site-footer .kim-bonus{
+  color:var(--coral);cursor:pointer;
+  font-family:'Fredoka',sans-serif;font-weight:600;
+  position:relative;
+  transition:color .2s;
+}
+.site-footer .kim-bonus:hover{color:var(--neon-rose)}
+.site-footer .kim-bonus .spark-r{
+  display:inline-block;animation:sparkleR 1.8s ease-in-out infinite alternate;
+}
+@keyframes sparkleR{0%{opacity:.4}100%{opacity:1}}
+
+/* ============================================================
+   TOAST / fan-chant
+   ============================================================ */
+.fan-chant{
+  position:fixed;top:50%;left:50%;transform:translate(-50%,-50%) scale(0);
+  font-family:'Fredoka',sans-serif;font-weight:700;
+  font-size:clamp(2rem,6vw,3.4rem);
+  color:var(--coral);
+  text-shadow:0 0 20px var(--coral),0 0 40px rgba(242,140,140,.4);
+  pointer-events:none;z-index:9998;
+  text-align:center;
+  opacity:0;
+  transition:opacity .2s,transform .2s;
+}
+.fan-chant.show{opacity:1;transform:translate(-50%,-50%) scale(1.05)}
+.fan-chant .line{white-space:nowrap}
+.fan-chant .line+brbr{display:block}
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
+@media (max-width:760px){
+  .nav-links{display:none}
+  .nav-cta{font-size:.78rem;padding:.45rem .8rem}
+  .timeline-item{padding-left:50px}
+  .timeline-line{left:0}
+  .timeline-item .dot{left:-2px}
+  .quiz-options{grid-template-columns:1fr 1fr}
+  .q-opt .opt-sub{display:none}
+  .trainee-bar-wrap:not(.visible){display:none}
+  .trainee-bar-wrap{position:relative;left:auto;bottom:auto;width:auto;margin:0 22px 14px;opacity:1;transform:none}
+  .logo-img.alt{width:150px;height:150px;font-size:1.1rem}
+}
+
+@media (max-width:480px){
+  .quiz-options{grid-template-columns:1fr}
+  .hero-cta-row .btn{font-size:.9rem;padding:.8rem 1.4rem}
+}
+
+/* ============================================================
+   REDUCED MOTION
+   ============================================================ */
+@media (prefers-reduced-motion:reduce){
+  *{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
+  html{scroll-behavior:auto}
+  .star{animation:none;opacity:.6}
+  .halo-ring{animation:none}
+  .logo-wrap{animation:none}
+  .scroll-hint,.scroll-hint .arrow{animation:none}
+  .trainee-bar-fill{transition:none}
+  #cursor-star{display:none!important}
+  .flip-card{transition:none}
+}
+</style>
+</head>
+<body>
+
+<!-- ============================================================
+     CUSTOM CURSOR (étoile scintillante)
+     ============================================================ -->
+<div id="cursor-star" aria-hidden="true"></div>
+
+<!-- ============================================================
+     FANU-CHANT OVERLAY (strawberry easter egg)
+     ============================================================ -->
+<div class="fan-chant" id="fanChant" aria-hidden="true">
+  <div class="line">KIM!</div><brbr>
+  <div class="line">KIM!</div><brbr>
+  <div class="line">KIM!</div>
+</div>
+
+<!-- ============================================================
+     NAV
+     ============================================================ -->
+<nav class="nav" id="nav" aria-label="Navigation">
+  <div class="nav-logo">
+    <span style="font-size:1.3rem">✦</span>
+    KIM<span class="kr">김</span>
+  </div>
+  <div class="nav-links">
+    <a href="#trainee">Photocard</a>
+    <a href="#parcours">Parcours</a>
+    <a href="#competences">Ce qu'il sait</a>
+    <a href="#quiz">Quiz</a>
+    <a href="#demos">Démos</a>
+  </div>
+  <a class="nav-cta" href="mailto:themaknaek@gmail.com?subject=Demande%20de%20d%C3%A9mos%20Kim%20the%20maknae&body=Bonjour%2C%20je%20d%C3%A9couvre%20Kim%20et%20j%27aimerais%20recevoir%20ses%20vid%C3%A9os%20d%C3%A9mos.%20Mon%20projet%3A%20">Demander les démos</a>
+</nav>
+
+<!-- ============================================================
+     HERO
+     ============================================================ -->
+<section class="hero" id="hero">
+  <div class="hero-bg" aria-hidden="true"></div>
+
+  <!-- Halo néon autour du logo -->
+  <div class="halo-ring drift" aria-hidden="true" style="top:50%;left:50%;margin:-160px 0 0 -160px"></div>
+
+  <!-- Couche d'étoiles -->
+  <div class="stars-layer" id="starsLayer" aria-hidden="true"></div>
+
+  <!-- Logo (emplacement dédié au vrai fichier logo-kim.png) -->
+  <div class="logo-wrap">
+    <img
+      class="logo-img"
+      id="logoImg"
+      src="logo-kim.png"
+      alt="Logo de KIM the maknae : chibi kawaii d'un garçon noir aux cheveux afro crépus, avec des étoiles, une fraise, un gyoza, un bol de nouilles et le hangul 김"
+      onerror="this.classList.add('alt');this.removeAttribute('src');this.style.background='linear-gradient(180deg,#5b3f2a,#3a2618)';this.style.borderColor='var(--lilac)'"
+      width="220"
+      height="220"
+    />
+  </div>
+
+  <h1 class="hero-title">Tu le découvres avant tout le monde.</h1>
+  <p class="hero-sub">KIM, 10 ans. Chant, danse, théâtre. Le maknae qui monte.</p>
+
+  <div class="hero-cta-row">
+    <a class="btn coral" href="mailto:themaknaek@gmail.com?subject=Demande%20de%20d%C3%A9mos%20Kim%20the%20maknae&body=Bonjour%2C%20je%20d%C3%A9couvre%20Kim%20et%20j%27aimerais%20recevoir%20ses%20vid%C3%A9os%20d%C3%A9mos.%20Mon%20projet%3A%20">
+      Demander les démos
+      <span class="arrow">→</span>
+    </a>
+    <a class="btn ghost" href="#trainee">
+      Voir sa photocard
+      <span class="arrow">↓</span>
+    </a>
+  </div>
+
+  <div class="scroll-hint" aria-hidden="true">
+    <span>Déroule le teaser</span>
+    <span class="arrow">↓</span>
+  </div>
+</section>
+
+<!-- ============================================================
+     TRAINEE LEVEL BAR
+     ============================================================ -->
+<div class="trainee-bar-wrap" id="traineeBar" aria-hidden="true">
+  <div class="trainee-bar-label">Trainee Level</div>
+  <div class="trainee-bar-track"><div class="trainee-bar-fill" id="traineeFill"></div></div>
+  <div class="trainee-bar-cap" id="traineeCap">Rookie en route</div>
+</div>
+
+<!-- ============================================================
+     SECTION: TRAINEE CARD (flip photocard)
+     ============================================================ -->
+<section class="section" id="trainee">
+  <div class="container">
+    <span class="section-label">Photocard de profil</span>
+    <h2>La carte qui te parle.</h2>
+    <p style="text-align:center;max-width:520px;margin:0 auto 24px">Flip-la. Au verso, tout ce que tu veux savoir sur le maknae — sans les détails superflus.</p>
+
+    <div class="trainee-card">
+      <div class="flip-card" id="flipCard" role="button" tabindex="0" aria-label="Photocard KIM the maknae, cliquez pour retourner" aria-live="polite">
+        <!-- RECTO -->
+        <div class="flip-face flip-recto">
+          <span class="pc-badge">Photocard · Rookie</span>
+          <div class="pc-figure" aria-hidden="true">KIM</div>
+          <div class="pc-name">KIM the maknae</div>
+          <div class="pc-title">Chant · Danse · Théâtre</div>
+          <span class="tap-hint">
+            <span class="key">tap</span> ou <span class="key">clic</span> pour retourner
+          </span>
+          <span class="pc-edition">Ed. Début · N° 001</span>
+        </div>
+        <!-- VERSO -->
+        <div class="flip-face flip-verso">
+          <div class="pc-avatar" aria-hidden="true"></div>
+          <div class="pc-vername">KIM the maknae</div>
+          <div class="pc-vertitle">Fiche de profil · 10 ans</div>
+
+          <div class="pc-badges">
+            <span class="pc-badge-tag">Vocal</span>
+            <span class="pc-badge-tag">Main Dancer</span>
+            <span class="pc-badge-tag">Actor</span>
+          </div>
+
+          <p class="pc-fact"><strong>Âge :</strong> 10 ans</p>
+          <p class="pc-fact"><strong>Formation :</strong> 3 ans de comédie musicale à l'AICOM (Académie Internationale de Comédie Musicale, première école de comédie musicale d'Europe) — chant, danse et théâtre chaque semaine.</p>
+          <p class="pc-fact"><strong>Sélection :</strong> École du Roi Lion — formation officielle du spectacle Le Roi Lion à Paris.</p>
+          <p class="pc-fact"><strong>Clip :</strong> Danseur dans le clip officiel « Afro Beauté » d'Eloïsha Iza — plus de 1,3 M de vues.</p>
+          <p class="pc-fact"><strong>Repérage :</strong> Visibilité dans une vidéo K-pop internationale tournée à Paris.</p>
+
+          <div class="pc-status">
+            <span class="big">Rookie</span>
+            <span style="opacity:.8;margin:0 6px">·</span>
+            Debut en approche
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     SECTION: PARCOURS (scrolly timeline)
+     ============================================================ -->
+<section class="section" id="parcours">
+  <div class="container">
+    <span class="section-label">Parcours</span>
+    <h2>Ce qui le fait monter.</h2>
+    <p style="max-width:560px;margin-bottom:30px">Trois ans de formation, une sélection prestigieuse, un clip qui a dépassé un million de vues. Chaque étape compte.</p>
+
+    <div class="timeline">
+      <div class="timeline-line" aria-hidden="true"></div>
+
+      <div class="timeline-item" data-reveal>
+        <span class="dot" aria-hidden="true"></span>
+        <div class="timeline-card">
+          <div class="year">Il y a 3 ans</div>
+          <h3>3 ans de comédie musicale à l'AICOM</h3>
+          <p>Chant, danse et théâtre chaque semaine à l'Académie Internationale de Comédie Musicale — la première école de comédie musicale d'Europe. Une base solide, une discipline de fer.</p>
+          <div class="extra">Une formation qui ne laisse rien au hasard : voix, corps, scène. Tout y a été travaillé.</div>
+        </div>
+      </div>
+
+      <div class="timeline-item" data-reveal>
+        <span class="dot" aria-hidden="true"></span>
+        <div class="timeline-card">
+          <div class="year">Sélection</div>
+          <h3>École du Roi Lion — Paris</h3>
+          <p>Sélectionné pour la formation officielle du spectacle Le Roi Lion à Paris. Une scène, un jeu, une présence qui grandissent.</p>
+          <div class="extra">L'école du Roi Lion forme les jeunes comédiens à la grande scène. Kim y a appris ce qu'est le registre, le jeu et la confiance scénique.</div>
+        </div>
+      </div>
+
+      <div class="timeline-item" data-reveal>
+        <span class="dot" aria-hidden="true"></span>
+        <div class="timeline-card">
+          <div class="year">Clip pro</div>
+          <h3>Danseur dans « Afro Beauté » — Eloïsha Iza</h3>
+          <p>Danseur principal dans le clip officiel d'Eloïsha Iza. Plus de 1,3 million de vues. Une preuve : il sait ce que veut une caméra.</p>
+          <div class="extra">Le clip « Afro Beauté » a mis en lumière son afro comme une fierté — un élément d'identité, pas un accessoire.</div>
+        </div>
+      </div>
+
+      <div class="timeline-item" data-reveal>
+        <span class="dot" aria-hidden="true"></span>
+        <div class="timeline-card">
+          <div class="year">Repérage</div>
+          <h3>Visibilité dans une vidéo K-pop internationale — Paris</h3>
+          <p>Repéré dans une vidéo K-pop tournée à Paris. La rue, la scène, l'énergie : tout a convergé.</p>
+          <div class="extra">Paris, cadre de choix pour un rookie qui porte la culture K-pop avec authenticité.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     SECTION: CE QU'IL SAIT FAIRE
+     ============================================================ -->
+<section class="section" id="competences">
+  <div class="container">
+    <span class="section-label">Ce qu'il sait faire</span>
+    <h2>Quatre atouts. Pas de chiffres inventés.</h2>
+    <p style="max-width:560px;margin-bottom:10px">Il ne remplit pas de cases avec des pourcentages. Il livre.</p>
+
+    <div class="skills-grid">
+      <div class="skill-card">
+        <div class="icon" aria-hidden="true">🎤</div>
+        <h3>Chant</h3>
+        <p>Voix claire, phrasé, présence. Il chante avec le corps et le regard.</p>
+        <span class="spark" aria-hidden="true">✦</span>
+      </div>
+      <div class="skill-card">
+        <div class="icon" aria-hidden="true">💃</div>
+        <h3>Danse — spécialité K-pop</h3>
+        <p>Groove, nettoyage, énergie qui crève l'écran. La K-pop est sa langue.</p>
+        <span class="spark" aria-hidden="true">✦</span>
+      </div>
+      <div class="skill-card">
+        <div class="icon" aria-hidden="true">🎭</div>
+        <h3>Théâtre</h3>
+        <p>Jeu, registre, jeu de scène. Trois ans d'AICOM, formation du Roi Lion : il sait jouer.</p>
+        <span class="spark" aria-hidden="true">✦</span>
+      </div>
+      <div class="skill-card">
+        <div class="icon" aria-hidden="true">🌟</div>
+        <h3>Présence scénique</h3>
+        <p>Quelqu'un qui occupe une scène sans bruit inutile. Qui fixe, qui rayonne, qui finit.</p>
+        <span class="spark" aria-hidden="true">✦</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     SECTION: QUIZ
+     ============================================================ -->
+<section class="section" id="quiz">
+  <div class="container">
+    <span class="section-label">Le quiz qui te fait gagner du temps</span>
+    <h2>C'est quoi ton projet ?</h2>
+    <p style="max-width:480px;margin-bottom:20px">4 questions. Une évidence à la fin.</p>
+
+    <div class="quiz">
+      <div class="quiz-inner">
+        <div class="quiz-progress"><div class="quiz-progress-fill" id="quizProgress"></div></div>
+
+        <!-- QUESTION 1 -->
+        <div class="quiz-step active" data-q="1">
+          <div class="quiz-q">Tu prépares quoi ?</div>
+          <div class="quiz-context">Dis-nous tout. Ce sera notre guide.</div>
+          <div class="quiz-options" role="radiogroup" aria-label="Question 1">
+            <button class="q-opt" data-value="clip" role="radio" aria-checked="false">
+              <span class="opt-icon" aria-hidden="true">🎬</span>
+              <span class="opt-label">Un clip ou une scène</span>
+            </button>
+            <button class="q-opt" data-value="evenement" role="radio" aria-checked="false">
+              <span class="opt-icon" aria-hidden="true">🎪</span>
+              <span class="opt-label">Un événement</span>
+            </button>
+            <button class="q-opt" data-value="contenu" role="radio" aria-checked="false">
+              <span class="opt-icon" aria-hidden="true">📱</span>
+              <span class="opt-label">Du contenu réseaux</span>
+            </button>
+            <button class="q-opt" data-value="casting" role="radio" aria-checked="false">
+              <span class="opt-icon" aria-hidden="true">🎯</span>
+              <span class="opt-label">Un casting ou une prod</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- QUESTION 2 -->
+        <div class="quiz-step" data-q="2" style="display:none">
+          <div class="quiz-q">Il te faut quoi surtout ?</div>
+          <div class="quiz-context">Ce qui compte pour toi, en vrac.</div>
+          <div class="quiz-options" role="radiogroup" aria-label="Question 2">
+            <button class="q-opt" data-value="energie" role="radio" aria-checked="false">
+              <span class="opt-icon" aria-hidden="true">⚡</span>
+              <span class="opt-label">De l'énergie qui crève l'écran</span>
+            </button>
+            <button class="q-opt" data-value="rigueur" role="radio" aria-checked="false">
+              <span class="opt-icon" aria-hidden="true">📐</span>
+              <span class="opt-label">De la rigueur, ça doit être carré</span>
+            </button>
+            <button class="q-opt" data-value="charme" role="radio" aria-checked="false">
+              <span class="opt-icon" aria-hidden="true">✨</span>
+              <span class="opt-label">Du charme et du naturel</span>
+            </button>
+            <button class="q-opt" data-value="apprendre" role="radio" aria-checked="false">
+              <span class="opt-icon" aria-hidden="true">🧠</span>
+              <span class="opt-label">Quelqu'un qui apprend vite</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- QUESTION 3 -->
+        <div class="quiz-step" data-q="3" style="display:none">
+          <div class="quiz-q">C'est pour quand ?</div>
+          <div class="quiz-context">Pas de jugement. Juste une idée.</div>
+          <div class="quiz-options" role="radiogroup" aria-label="Question 3">
+            <button class="q-opt" data-value="urgent" role="radio" aria-checked="false">
+              <span class="opt-icon" aria-hidden="true">🚨</span>
+              <span class="opt-label">Hier (urgent)</span>
+              <span class="opt-sub">On bouge tout de suite</span>
+            </button>
+            <button class="q-opt" data-value="bientot" role="radio" aria-checked="false">
+              <span class="opt-icon" aria-hidden="true">📅</span>
+              <span class="opt-label">Bientôt</span>
+              <span class="opt-sub">Quelques semaines</span>
+            </button>
+            <button class="q-opt" data-value="duree" role="radio" aria-checked="false">
+              <span class="opt-icon" aria-hidden="true">🧱</span>
+              <span class="opt-label">On construit sur la durée</span>
+              <span class="opt-sub">Un projet qui dure</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- QUESTION 4 -->
+        <div class="quiz-step" data-q="4" style="display:none">
+          <div class="quiz-q">Le petit plus qui te fait dire oui ?</div>
+          <div class="quiz-context">Ce qui te ferait cliquer sans hésiter.</div>
+          <div class="quiz-options" role="radiogroup" aria-label="Question 4">
+            <button class="q-opt" data-value="danse" role="radio" aria-checked="false">
+              <span class="opt-icon" aria-hidden="true">💃</span>
+              <span class="opt-label">Il danse la K-pop</span>
+            </button>
+            <button class="q-opt" data-value="chant" role="radio" aria-checked="false">
+              <span class="opt-icon" aria-hidden="true">🎤</span>
+              <span class="opt-label">Il chante</span>
+            </button>
+            <button class="q-opt" data-value="joue" role="radio" aria-checked="false">
+              <span class="opt-icon" aria-hidden="true">🎭</span>
+              <span class="opt-label">Il joue</span>
+            </button>
+            <button class="q-opt" data-value="lesTrois" role="radio" aria-checked="false">
+              <span class="opt-icon" aria-hidden="true">🌟</span>
+              <span class="opt-label">Les trois en fait</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- NAVIGATION -->
+        <div class="quiz-nav">
+          <button class="quiz-back" id="quizBack" style="visibility:hidden">← Retour</button>
+          <button class="quiz-next" id="quizNext" disabled>Continuer →</button>
+        </div>
+
+        <!-- RÉSULTAT -->
+        <div class="quiz-result" id="quizResult">
+          <span class="result-badge">✅ Verdict</span>
+          <h3>La meilleure solution pour toi : contacter Kim</h3>
+          <p class="result-summary" id="resultSummary"></p>
+          <a class="result-cta" id="resultCta" href="#">
+            Demander les démos
+            <span class="arrow">→</span>
+          </a>
+          <div class="result-refresh">
+            Pas le résultat attendu ? <a href="#" id="refaireQuiz">refaire le quiz</a>
+          </div>
+        </div>
+
+        <canvas class="confetti-canvas" id="confettiCanvas" aria-hidden="true"></canvas>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     SECTION: L'APERÇU SE MÉRITE (locked demos)
+     ============================================================ -->
+<section class="section" id="demos">
+  <div class="container">
+    <span class="section-label">L'aperçu se mérite</span>
+    <h2>Le mystère, c'est nous.</h2>
+    <p style="max-width:520px;margin-bottom:8px">Aucune vidéo affichée. Des cartes verrouillées, floues, qui donnent envie. Le mail, c'est ce qui les débloque.</p>
+
+    <div class="demos-grid">
+      <div class="demo-card locked">
+        <div class="glow-spot" aria-hidden="true"></div>
+        <div class="dm-icon" aria-hidden="true">🕺</div>
+        <div class="lock" aria-hidden="true">🔒</div>
+        <div class="dm-title">Random dance à Paris</div>
+        <div class="dm-tag">K-pop · street · énergie</div>
+        <div class="dm-hint">Débloque les démos — écris à Kim</div>
+      </div>
+      <div class="demo-card locked">
+        <div class="glow-spot" aria-hidden="true"></div>
+        <div class="dm-icon" aria-hidden="true">🎭</div>
+        <div class="lock" aria-hidden="true">🔒</div>
+        <div class="dm-title">Scène et spectacle</div>
+        <div class="dm-tag">Présence · jeu · scène</div>
+        <div class="dm-hint">Débloque les démos — écris à Kim</div>
+      </div>
+      <div class="demo-card locked">
+        <div class="glow-spot" aria-hidden="true"></div>
+        <div class="dm-icon" aria-hidden="true">🎤</div>
+        <div class="lock" aria-hidden="true">🔒</div>
+        <div class="dm-title">Chant en live</div>
+        <div class="dm-tag">Voix · phrasé · présence</div>
+        <div class="dm-hint">Débloque les démos — écris à Kim</div>
+      </div>
+    </div>
+
+    <div class="demo-cta-row">
+      <a class="btn gold" href="mailto:themaknaek@gmail.com?subject=Demande%20de%20d%C3%A9mos%20Kim%20the%20maknae&body=Bonjour%2C%20je%20d%C3%A9couvre%20Kim%20et%20j%27aimerais%20recevoir%20ses%20vid%C3%A9os%20d%C3%A9mos.%20Mon%20projet%3A%20">
+        Recevoir les démos par mail
+        <span class="arrow">✉</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     SECTION: CONTACT FINAL
+     ============================================================ -->
+<section class="section" id="contact">
+  <div class="container">
+    <div class="contact-block">
+      <h2>Prêt à rencontrer le maknae ?</h2>
+      <p class="sub">Un mail, et tu vois. Les demandes sont gérées par l'équipe de Kim — sa famille.</p>
+      <a class="contact-email" href="mailto:themaknaek@gmail.com?subject=Demande%20de%20d%C3%A9mos%20Kim%20the%20maknae&body=Bonjour%2C%20je%20d%C3%A9couvre%20Kim%20et%20j%27aimerais%20recevoir%20ses%20vid%C3%A9os%20d%C3%A9mos.%20Mon%20projet%3A%20">
+        <span class="at">@</span> themaknaek<span class="at">@</span>gmail.com
+        <span class="arrow" style="font-size:1rem">✉</span>
+      </a>
+      <p class="contact-foot">
+        <span class="available">Disponible en Île-de-France et au-delà.</span>
+        &nbsp;·&nbsp; KIM the maknae, fighting 화이팅
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     FOOTER
+     ============================================================ -->
+<footer class="site-footer">
+  <div>
+    <span class="fighting">KIM the maknae, fighting 화이팅</span>
+    &nbsp;·&nbsp;
+    <a href="mailto:themaknaek@gmail.com" style="color:var(--violet);font-weight:600">themaknaek@gmail.com</a>
+    &nbsp;·&nbsp;
+    <span class="kim-bonus" id="kimBonus" role="button" tabindex="0" aria-label="Cliquez pour un petit plus">
+      김 <span class="spark-r">✦</span>
+    </span>
+  </div>
+</footer>
+
+<!-- ============================================================
+     JAVASCRIPT
+     ============================================================ -->
+<script>
+(function(){
+  'use strict';
+
+  /* ==========================================================
+     UTILITÉS
+     ========================================================== */
+  var isTouch = ('ontouchstart' in window) || (navigator.maxTouchPoints > 0);
+  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function qs(sel, ctx){ return (ctx || document).querySelector(sel); }
+  function qsa(sel, ctx){ return (ctx || document).querySelectorAll(sel); }
+  function mailto(){
+    return 'mailto:themaknaek@gmail.com?subject=Demande%20de%20d%C3%A9mos%20Kim%20the%20maknae&body=Bonjour%2C%20je%20d%C3%A9couvre%20Kim%20et%20j%27aimerais%20recevoir%20ses%20vid%C3%A9os%20d%C3%A9mos.%20Mon%20projet%3A%20';
+  }
+  function openMail(){
+    window.location.href = mailto();
+  }
+  function $(id){ return document.getElementById(id); }
+
+  /* ==========================================================
+     ÉTOILES HERO
+     ========================================================== */
+  function createStars(){
+    var layer = $('starsLayer');
+    var count = reduceMotion ? 12 : 60;
+    for (var i=0;i<count;i++){
+      var s = document.createElement('span');
+      s.className = 'star';
+      var size = reduceMotion ? 4 : (2 + Math.random()*4);
+      s.style.width = size + 'px';
+      s.style.height = size + 'px';
+      s.style.left = (Math.random()*100) + '%';
+      s.style.top = (Math.random()*100) + '%';
+      s.style.animationDelay = (Math.random()*4).toFixed(2) + 's';
+      s.style.animationDuration = (2.5 + Math.random()*3).toFixed(2) + 's';
+      layer.appendChild(s);
+    }
+  }
+  createStars();
+
+  /* ==========================================================
+     CUSTOM CURSOR (étoile) — desktop, pas reduced-motion
+     ========================================================== */
+  if (!isTouch && !reduceMotion){
+    var cursor = $('cursor-star');
+    var hideOnLeave = false;
+    var x = -999, y = -999, tx = -999, ty = -999;
+
+    function moveCursor(e){
+      tx = e.clientX;
+      ty = e.clientY;
+    }
+    document.addEventListener('mousemove', moveCursor, {passive:true});
+
+    function lerp(){
+      x += (tx - x) * 0.18;
+      y += (ty - y) * 0.18;
+      if (Math.abs(tx - x) > 0.5 || Math.abs(ty - y) > 0.5){
+        cursor.style.transform = 'translate(' + x + 'px,' + y + 'px) translate(-50%,-50%)';
+      }
+      requestAnimationFrame(lerp);
+    }
+    lerp();
+
+    document.addEventListener('mouseenter', function(){
+      hideOnLeave = false;
+      cursor.style.display = 'block';
+    });
+    document.addEventListener('mouseleave', function(){
+      hideOnLeave = true;
+      cursor.style.display = 'none';
+    });
+
+    // Réduire la taille du curseur sur les boutons / liens
+    var interactiveEls = qsa('a.btn, .btn, .q-opt, .nav-cta, .contact-email, .kim-bonus, .flip-card, [data-reveal], .timeline-card, .skill-card, .demo-card');
+    interactiveEls.forEach(function(el){
+      el.addEventListener('mouseenter', function(){
+        cursor.style.width = '22px';
+        cursor.style.height = '22px';
+        cursor.style.background = 'radial-gradient(circle at 35% 35%,#fff,transparent 55%),var(--coral)';
+        cursor.style.boxShadow = '0 0 12px var(--coral),0 0 24px rgba(242,140,140,.4)';
+      });
+      el.addEventListener('mouseleave', function(){
+        cursor.style.width = '34px';
+        cursor.style.height = '34px';
+        cursor.style.background = 'radial-gradient(circle at 35% 35%,#fff,transparent 55%),radial-gradient(circle at 70% 70%,var(--gold),transparent 60%),var(--gold)';
+        cursor.style.boxShadow = '0 0 18px var(--gold),0 0 36px rgba(245,215,126,.4)';
+      });
+    });
+  }
+
+  /* ==========================================================
+     TRAINEE LEVEL BAR (scroll)
+     ========================================================== */
+  (function(){
+    var bar = $('traineeBar');
+    var fill = $('traineeFill');
+    var cap = $('traineeCap');
+    var hero = $('hero');
+    var heroH = hero ? hero.offsetHeight : 600;
+    var targets = [
+      {pct:25, cap:'Formation en cours'},
+      {pct:50, cap:'Rookie en route'},
+      {pct:72, cap:'Clip déjà viral'},
+      {pct:90, cap:'Prêt pour le debut'},
+      {pct:100, cap:'Le maknae est là'}
+    ];
+    var currentCap = targets[0].cap;
+    cap.textContent = currentCap;
+
+    function update(){
+      var sc = window.scrollY || window.pageYOffset;
+      var maxY = (document.documentElement.scrollHeight - window.innerHeight);
+      var ratio = Math.min(1, Math.max(0, sc / (maxY || 1)));
+      // S'arrête à 100% quand on a atteint le footer
+      var pct = Math.min(100, Math.round(ratio * 100));
+      fill.style.width = pct + '%';
+
+      var newCap = targets[0].cap;
+      for (var i=0;i<targets.length;i++){
+        if (pct >= targets[i].pct) newCap = targets[i].cap;
+      }
+      if (newCap !== currentCap){
+        currentCap = newCap;
+        cap.textContent = currentCap;
+      }
+
+      if (ratio > 0.04){
+        bar.classList.add('visible');
+      } else {
+        bar.classList.remove('visible');
+      }
+    }
+    window.addEventListener('scroll', update, {passive:true});
+    window.addEventListener('resize', update, {passive:true});
+    update();
+  })();
+
+  /* ==========================================================
+     PHOTOCARD FLIP (3D)
+     ========================================================== */
+  (function(){
+    var card = $('flipCard');
+    var status = 'recto'; // recto | verso
+
+    function flip(){
+      if (reduceMotion){ return; }
+      status = (status === 'recto') ? 'verso' : 'recto';
+      card.classList.toggle('flipped', status === 'verso');
+      card.setAttribute('aria-label',
+        status === 'verso'
+          ? 'Photocard retournée — fiche de profil KIM the maknae'
+          : 'Photocard KIM the maknae — cliquez pour retourner');
+    }
+
+    card.addEventListener('click', function(e){
+      // empêche le flip s'il clic sur un lien à l'intérieur (sécurité)
+      if (e.target.closest('a')) return;
+      flip();
+    });
+    card.addEventListener('keydown', function(e){
+      if (e.key === 'Enter' || e.key === ' ' || e.key === 'Space'){
+        e.preventDefault();
+        flip();
+      }
+    });
+    // Support tactile : simple tap = flip
+    if (!isTouch){
+      // sur desktop, le clic suffit
+    }
+    // double-tap mobile éviter le double-flip
+    var lastTap = 0;
+    card.addEventListener('touchend', function(e){
+      var now = Date.now();
+      if (now - lastTap < 300){
+        e.preventDefault();
+        flip();
+      }
+      lastTap = now;
+    }, {passive:false});
+  })();
+
+  /* ==========================================================
+     TIMELINE REVEAL au scroll
+     ========================================================== */
+  (function(){
+    var items = qsa('[data-reveal]');
+    if (items.length === 0) return;
+    var line = document.querySelector('.timeline-line');
+    var revealed = false;
+
+    function check(){
+      var trigger = window.innerHeight * 0.82;
+      items.forEach(function(item, i){
+        var top = item.getBoundingClientRect().top;
+        if (top < trigger){
+          item.classList.add('revealed');
+          // la ligne se remplit selon l'avancement
+          if (line){
+            var total = items.length;
+            var done = items.length - items.filter(function(it){ return !it.classList.contains('revealed'); }).length;
+            var pct = Math.min(100, Math.round((done / total) * 100));
+            line.style.background = 'linear-gradient(180deg, ' +
+              'var(--lilac) 0%, ' +
+              'var(--gold) ' + (pct*0.5) + '%, ' +
+              'transparent ' + (pct*0.5) + '%)';
+          }
+        }
+      });
+    }
+    window.addEventListener('scroll', check, {passive:true});
+    check();
+  })();
+
+  /* ==========================================================
+     QUIZ
+     ========================================================== */
+  (function(){
+    var steps = qsa('.quiz-step');
+    var progress = $('quizProgress');
+    var nextBtn = $('quizNext');
+    var backBtn = $('quizBack');
+    var result = $('quizResult');
+    var summary = $('resultSummary');
+    var resultCta = $('resultCta');
+    var refaire = $('refaireQuiz');
+
+    var currentStep = 0;
+    var answers = { q1:null, q2:null, q3:null, q4:null };
+    var totalSteps = steps.length;
+
+    // Initialisation des radios
+    steps.forEach(function(step){
+      var btns = qsa('.q-opt', step);
+      btns.forEach(function(b){
+        b.addEventListener('click', function(){
+          // Désélectionner les autres de la même question
+          var parent = b.closest('.quiz-step');
+          qsa('.q-opt', parent).forEach(function(bb){
+            bb.classList.remove('selected');
+            bb.setAttribute('aria-checked','false');
+          });
+          b.classList.add('selected');
+          b.setAttribute('aria-checked','true');
+
+          var q = parent.getAttribute('data-q');
+          if (q) answers['q'+q] = b.getAttribute('data-value');
+
+          // Activer le bouton suivant si une réponse
+          if (answers['q'+q]){
+            nextBtn.disabled = false;
+            // si dernière question, changer le texte
+            if (q == '4'){
+              nextBtn.textContent = 'Voir le verdict';
+            }
+          }
+        });
+        // support clavier
+        b.addEventListener('keydown', function(e){
+          if (e.key === 'Enter' || e.key === ' '){
+            e.preventDefault();
+            b.click();
+          }
+        });
+      });
+    });
+
+    function showStep(idx){
+      steps.forEach(function(s, i){
+        s.style.display = (i === idx) ? 'block' : 'none';
+        if (i === idx){
+          s.classList.add('active');
+        } else {
+          s.classList.remove('active');
+        }
+      });
+      // mise à jour progress
+      var pct = Math.round(((idx) / (totalSteps - 1)) * 100);
+      progress.style.width = pct + '%';
+
+      // visibilité back
+      backBtn.style.visibility = (idx === 0) ? 'hidden' : 'visible';
+
+      // si on est à la dernière question, changer le texte du bouton
+      if (idx === totalSteps - 1){
+        nextBtn.textContent = answers.q4 ? 'Voir le verdict' : 'Continuer →';
+        nextBtn.disabled = !answers.q4;
+      }
+
+      // focus sur le premier opt de la nouvelle question (accessibilité)
+      var opts = qsa('.q-opt', steps[idx]);
+      if (opts.length){
+        // pas de focus automatique pour ne pas surprendre, mais on laisse le focus sur le bouton next si reformulé
+      }
+    }
+
+    function showResult(){
+      steps.forEach(function(s){ s.style.display='none'; s.classList.remove('active'); });
+      result.classList.add('active');
+
+      // résumé personnalisé
+      var q1 = answers.q1;
+      var q4 = answers.q4;
+
+      var projetLabel = {
+        clip:'ton clip ou ta scène',
+        evenement:'ton événement',
+        contenu:'ton contenu réseaux',
+        casting:'ton casting ou ta prod'
+      }[q1] || 'ton projet';
+
+      var talentLabel = {
+        danse:'danse la K-pop',
+        chant:'chante',
+        joue:'joue',
+        lesTrois:'fait les trois'
+      }[q4] || 'fait les trois';
+
+      summary.innerHTML =
+        'Pour <strong>' + projetLabel + '</strong>… ' +
+        'il te faut quelqu\'un qui <strong>' + talentLabel + '</strong>. ' +
+        'Bref : c\'est Kim. Demande ses démos, tu verras.';
+
+      // bouton résultat → mailto
+      resultCta.setAttribute('href', mailto());
+
+      // confettis
+      launchConfetti();
+
+      // Focus sur le bouton résultat pour accessibilité
+      setTimeout(function(){
+        resultCta.focus({preventScroll:true});
+      }, 150);
+    }
+
+    // Bouton suivant
+    nextBtn.addEventListener('click', function(){
+      if (nextBtn.disabled) return;
+      if (currentStep < totalSteps - 1){
+        currentStep++;
+        showStep(currentStep);
+      } else {
+        // dernière question remplie → résultat
+        showResult();
+      }
+    });
+
+    // Bouton retour
+    backBtn.addEventListener('click', function(){
+      if (currentStep > 0){
+        currentStep--;
+        showStep(currentStep);
+        // réactiver le bouton suivant si une réponse
+        var q = 'q' + (currentStep + 1);
+        if (answers[q]){
+          nextBtn.disabled = false;
+        }
+      }
+    });
+
+    // Initialisation
+    showStep(0);
+
+    // Refaire le quiz
+    refaire.addEventListener('click', function(e){
+      e.preventDefault();
+      // reset
+      answers = { q1:null, q2:null, q3:null, q4:null };
+      currentStep = 0;
+      result.classList.remove('active');
+      // reset checkboxes
+      qsa('.q-opt').forEach(function(b){
+        b.classList.remove('selected');
+        b.setAttribute('aria-checked','false');
+      });
+      nextBtn.disabled = true;
+      nextBtn.textContent = 'Continuer →';
+      showStep(0);
+    });
+
+    // Raccourci clavier : Entrée sur le bouton suivant
+    nextBtn.addEventListener('keydown', function(e){
+      if (e.key === 'Enter'){ e.preventDefault(); nextBtn.click(); }
+    });
+  })();
+
+  /* ==========================================================
+     CONFETTI CANVAS (au verdict quiz + fraise)
+     ========================================================== */
+  var confetti = {
+    canvas:null, ctx:null, particles:[], running:false, raf:null,
+    colors:['#F28C8C','#B9A3E3','#F5D77E','#8B6FC7','#FF5A8A','#3A3340','#fff'],
+    launch:function(){
+      if (reduceMotion) return;
+      var c = $('confettiCanvas');
+      if (!c) return;
+      var ctx = c.getContext('2d');
+      this.canvas = c;
+      this.ctx = ctx;
+      this.particles = [];
+      this.running = true;
+
+      var rect = c.parentElement.getBoundingClientRect();
+      c.width = rect.width || 600;
+      c.height = rect.height || 400;
+
+      var count = 120;
+      for (var i=0;i<count;i++){
+        this.particles.push({
+          x: Math.random()*c.width,
+          y: Math.random()*c.height - c.height,
+          w: 6 + Math.random()*6,
+          h: 4 + Math.random()*5,
+          color: this.colors[Math.floor(Math.random()*this.colors.length)],
+          vx: (Math.random()-0.5)*2.2,
+          vy: 1.6 + Math.random()*2.4,
+          rot: Math.random()*Math.PI*2,
+          rv: (Math.random()-0.5)*0.12,
+          opacity: 1
+        });
+      }
+      if (this.raf) cancelAnimationFrame(this.raf);
+      this.loop();
+    },
+    loop:function(){
+      var ctx = this.ctx;
+      var p = this.particles;
+      ctx.clearRect(0,0,this.canvas.width,this.canvas.height);
+      var alive = false;
+      for (var i=0;i<p.length;i++){
+        var pt = p[i];
+        pt.x += pt.vx;
+        pt.y += pt.vy;
+        pt.rot += pt.rv;
+        pt.vy += 0.04;
+        pt.opacity -= 0.0018;
+        if (pt.y > this.canvas.height + 20 || pt.opacity <= 0){
+          pt.opacity = 0;
+        } else {
+          alive = true;
+        }
+        ctx.save();
+        ctx.translate(pt.x, pt.y);
+        ctx.rotate(pt.rot);
+        ctx.globalAlpha = Math.max(0, pt.opacity);
+        ctx.fillStyle = pt.color;
+        ctx.fillRect(-pt.w/2, -pt.h/2, pt.w, pt.h);
+        ctx.restore();
+      }
+      if (alive){
+        this.raf = requestAnimationFrame(this.loop.bind(this));
+      } else {
+        this.running = false;
+        ctx.clearRect(0,0,this.canvas.width,this.canvas.height);
+      }
+    }
+  };
+
+  /* ==========================================================
+     EASTER EGG : fraise → confettis + fan-chant
+     ========================================================== */
+  (function(){
+    // La "fraise" peut être déclenchée par un bouton dédié ou par le kim-bonus
+    var strawberryEl = document.createElement('button');
+    strawberryEl.className = 'strawberry-egg';
+    strawberryEl.setAttribute('aria-label','Cliquez pour un fan-chant KIM!');
+    strawberryEl.setAttribute('tabindex','0');
+    strawberryEl.style.cssText = [
+      'position:fixed;bottom:20px;right:20px;z-index:90;',
+      'width:46px;height:46px;border-radius:50%;',
+      'background:linear-gradient(135deg,#F28C8C,#e06868);',
+      'border:2px solid rgba(242,140,140,.5);',
+      'box-shadow:0 4px 14px rgba(242,140,140,.3);',
+      'display:flex;align-items:center;justify-content:center;',
+      'font-size:1.5rem;color:#fff;cursor:pointer;',
+      'transition:transform .15s,box-shadow .15s;',
+      'font-family:\'Fredoka\',sans-serif;font-weight:700;'
+    ].join('');
+    strawberryEl.textContent = '🍓';
+    document.body.appendChild(strawberryEl);
+
+    var chant = $('fanChant');
+    var chantTimer = null;
+
+    function fanChant pulse(){
+      chant.classList.add('show');
+      if (chantTimer) clearTimeout(chantTimer);
+      chantTimer = setTimeout(function(){
+        chant.classList.remove('show');
+      }, 1400);
+    }
+
+    function triggerEgg(e){
+      e.preventDefault();
+      confetti.launch();
+      // fan-chant tapé 3 fois rapide
+      var steps = ['KIM!','KIM!','KIM!'];
+      var seq = 0;
+      if (chantTimer) clearTimeout(chantTimer);
+      chant.classList.add('show');
+      // animer le texte en 변동
+      var chantText = chant.querySelector('.line') || chant;
+      // on a 3 spans .line
+      var lines = qsa('.fan-chant .line');
+      var i = 0;
+      function popNext(){
+        if (i < lines.length){
+          lines[i].style.opacity = '1';
+          lines[i].style.transform = 'scale(1.1)';
+          setTimeout(function(){
+            lines[i].style.opacity = '';
+            lines[i].style.transform = '';
+          }, 200);
+          i++;
+          setTimeout(popNext, 220);
+        } else {
+          chant.classList.add('show');
+          setTimeout(function(){ chant.classList.remove('show'); }, 900);
+        }
+      }
+      // reset
+      lines.forEach(function(l){ l.style.opacity = '0'; l.style.transform = 'scale(0.8)'; });
+      setTimeout(popNext, 80);
+    }
+
+    strawberryEl.addEventListener('click', triggerEgg);
+    strawberryEl.addEventListener('keydown', function(e){
+      if (e.key === 'Enter' || e.key === ' '){
+        e.preventDefault();
+        triggerEgg(e);
+      }
+    });
+
+    // aussi : cliquer sur le 김 bonus déclenche le meme effet
+    var kimBonus = $('kimBonus');
+    kimBonus.addEventListener('click', function(e){
+      e.preventDefault();
+      triggerEgg(e);
+    });
+    kimBonus.addEventListener('keydown', function(e){
+      if (e.key === 'Enter' || e.key === ' '){
+        e.preventDefault();
+        triggerEgg(e);
+      }
+    });
+  })();
+
+  /* ==========================================================
+     SMOOTH SCROLL interne (ancres)
+     ========================================================== */
+  qsa('a[href^="#"]').forEach(function(a){
+    a.addEventListener('click', function(e){
+      var id = a.getAttribute('href').slice(1);
+      if (!id) return;
+      var el = $(id) || document.querySelector('#' + id);
+      if (!el) return;
+      e.preventDefault();
+      var y = el.getBoundingClientRect().top + window.pageYOffset - 80;
+      window.scrollTo({top:y, behavior: reduceMotion ? 'auto' : 'smooth'});
+    });
+  });
+
+  /* ==========================================================
+     NAV close au scroll (mobile : on scrolle vers le bas => masque)
+     ========================================================== */
+  (function(){
+    var nav = $('nav');
+    var lastY = 0;
+    // sur desktop on garde la nav visible, sur mobile on peut la masquer au scroll down
+    if (window.innerWidth <= 760){
+      window.addEventListener('scroll', function(){
+        var y = window.pageYOffset || document.documentElement.scrollTop;
+        if (y > lastY && y > 60){
+          nav.classList.add('close');
+        } else {
+          nav.classList.remove('close');
+        }
+        lastY = y;
+      }, {passive:true});
+    }
+  })();
+
+  /* ==========================================================
+     Réduction du halo quand on scrolle (optionnel, décoratif)
+     ========================================================== */
+  (function(){
+    var halo = document.querySelector('.halo-ring');
+    if (!halo) return;
+    window.addEventListener('scroll', function(){
+      var y = window.pageYOffset || document.documentElement.scrollTop;
+      if (y > 120){
+        halo.style.opacity = Math.max(0.2, 1 - (y-120)/800);
+      } else {
+        halo.style.opacity = 1;
+      }
+    }, {passive:true});
+  })();
+
+  /* ==========================================================
+     Gestion du logo alt — si le vrai fichier est absent,
+     l'indicateur alt SVG chibi est montré (déjà géré en CSS onerror)
+     ========================================================== */
+  var logo = $('logoImg');
+  if (logo && logo.complete && logo.naturalWidth === 0){
+    logo.classList.add('alt');
+    logo.removeAttribute('src');
+  }
+
+  console.log('✦ KIM the maknae — site vitrine prêt. Fighting 화이팅!');
+})();
+</script>
+</body>
+</html>
